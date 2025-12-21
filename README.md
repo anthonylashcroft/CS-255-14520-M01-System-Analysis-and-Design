@@ -1,2 +1,17 @@
 # CS-255-14520-M01-System-Analysis-and-Design
-CS-255-14520-M01-System-Analysis-and-Design
+## Module Eight Journal  
+
+### Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The client *DriverPass* requested assistance in creating a web-based program to help new drivers pass their DMV exams to obtain their licenses. They realized that there was a large gap in online learning available to students resulting in a large failure rate when taking the DMV exams. The system that they requested would provide the ability for students to select between three available packages to learn driving and testing experience. It contained online practice tests, scheduling for driving appointments, ajd one-on-one training of DMF rules. The system is designed to provide the most up-to-date rules as provided by the DMV through a direct feed. Reporting was also requested to determine the throughput and success rate of the *DriverPass* system.  
+
+### What did you do particularly well?
+During the development of this project. I found that I excelled in the ability to translate the system's technical needs into non-technical details. This allowed for clear and concise communication with the stakeholders to foster project approval and future communication with the client.  
+
+### If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I would revise my System Design Document. Due to how busy my shcedule became, not only did I provide this deliverable late, but I also was not able to give my best effort into completing it. I would improve it by taking more time to ensure that all diagrams were complete, present them to peers for additional reveiw, and determine additional technical requirements that may be necessary for the success of the project.  
+
+### How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+By rewiewing the details of the client interview, I was able to deterine all of the client's needs. This also included needs that were not directly spoken, but also inferred by the questions that were asked during the interview. It is important to consider the user's needs when designing the system as this is the most critical proponent to the system's success. Without meeting these needs, adoption of the system will become more difficult, and also be met with opposition. Ensuring an experience that meets all exisiting, and possibly future, needs of the client fosters the success of the system and a positive relationship between you and the client for future business endeavors.  
+
+### How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+Using the Unified Modelling Lanugage (UML) to design the system duing this project resulted in a full system analysis that provided the entire picture of the system's design. Other documnetation such as the Business Requirements Document (BRD) and the System Design Document help to solidify the needs of the client when moving toward a final system design solution. During this course, I have learned the importance of using these methods toward system analysis and design and have begun to implement them in my current carrer role as a Robotic Process Automation (RPA) developer. Implementing these ideas and presenting them to my clients has allowed me to not only provide a scope for the project that I will be developing for them, but accountability that I not only deliver the produt that was signed upon, but that the changes they request may or may not be in scope.
